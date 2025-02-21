@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="IMG/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Breaking Bad – Que comience el juego!</title>
+</head>
+
+<body class="img-fondo">
+    <form id="formu" action="mailto:raul.rodriguez@proeducaglobal.com" method="post">
+        <fieldset>
+            <legend>Breaking Bad – Que comience el juego!</legend>
+            <fieldset>
+                <legend>Seleccione su Género</legend>
+                <input type="radio" name="genero" id="hombre" value="Hombre">
+                <label for="hombre">Hombre</label>
+                <input type="radio" name="genero" id="mujer" value="Mujer">
+                <label for="mujer">Mujer</label>
+                <input type="radio" name="genero" id="otro" value="Otro">
+                <label for="otro">Otro</label>
+                <input type="radio" name="genero" id="nsnc" value="NSNC">
+                <label for="nsnc">No quiero responder</label>
+            </fieldset>
+            <fieldset>
+                <legend>Datos Personales</legend>
+                <label for="nombre">Nombre:</label>
+                <input type="text" name="nombre" id="nombre" placeholder="Nombre" required>
+                <label for="apellidos">Apellidos:</label>
+                <input type="text" name="apellidos" id="apellidos" placeholder="Apellidos" required>
+                <label for="fecha_nacimiento">Fecha de Nacimiento:</label>
+                <input type="date" name="fecha_nacimiento" id="fecha_nacimiento">
+                <label for="dni">DNI:</label>
+                <input type="text" name="dni" id="dni" placeholder="DNI con letra">
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" name="correo" id="correo" placeholder="Email" required>
+            </fieldset>
+            <fieldset>
+                <legend>Dirección Postal</legend>
+                <label for="calle">Calle:</label>
+                <input type="text" name="calle" id="calle" placeholder="Calle">
+                <label for="numero">Número:</label>
+                <input type="text" name="numero" id="numero" placeholder="Número">
+                <label for="piso">Piso:</label>
+                <input type="text" name="piso" id="piso" placeholder="Piso">
+                <label for="codigo_postal">Código Postal:</label>
+                <input type="number" name="codigo_postal" id="codigo_postal" placeholder="Código Postal">
+                <label for="ciudad">Ciudad:</label>
+                <input type="text" name="ciudad" id="ciudad" placeholder="Ciudad">
+            </fieldset>
+            <fieldset>
+                <legend>Seleccione un Personaje</legend>
+                <label for="personaje">Seleccione un Personaje:</label>
+                <select name="personaje" id="personaje" required>
+                    <option disabled selected>Seleccione un personaje</option>
+                    <option value="Jessie Pinkman">Jessie Pinkman</option>
+                    <option value="Walter White">Walter White</option>
+                    <option value="Saul Goodman">Saul Goodman</option>
+                    <option value="Gustavo Fring">Gustavo Fring</option>
+                    <option value="Pollos Hermanos">Pollos Hermanos</option>
+                    <option value="Otros personajes">Otros personajes</option>
+                </select>
+            </fieldset>
+            <fieldset>
+                <legend>Comentarios</legend>
+                <label for="comentarios">Escribe tu comentario:</label>
+                <textarea name="comentarios" id="comentarios" rows="4" placeholder="Inserte aquí sus comentarios"
+                    class="textarea"></textarea>
+            </fieldset>
+            <fieldset>
+                <legend>Acciones</legend>
+                <button type="submit">Enviar</button>
+                <button type="reset">Borrar</button>
+
+                <label for="archivo">Subir archivo:</label>
+                <input type="file" name="archivo" id="archivo">
+            </fieldset>
+        </fieldset>
+    </form>
+</body>
+
+</html>
